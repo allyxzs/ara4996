@@ -1,0 +1,33 @@
+{
+ "n": 4996,
+ "name": "Accessible Design Organizer",
+ "function": "accessible design organizer with cards, collections, records and shared responsibilities",
+ "palette": "#bd93f9",
+ "layout": "blueprint",
+ "port": 49960,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  25.5,
+  2.55,
+  28.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (accessible details)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"30\" r=\"9\" fill=\"#bd93f9\"/><path d=\"M60 44 v26 M34 54 h52 M60 70 l-14 30 M60 70 l16 26\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
